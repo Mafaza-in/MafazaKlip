@@ -1,0 +1,6 @@
+{
+  "name": "KlipStudio",
+  "description": "Editor video berbasis browser 100% lokal tanpa API key dengan timeline multi-track, transisi, filter, efek video, chroma key, dan auto-captions.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
